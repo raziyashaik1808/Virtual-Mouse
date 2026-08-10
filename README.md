@@ -95,5 +95,5 @@ Press ESC to exit the application.
 
 ## Author
 
-Raziya Shaik
+Raziya Shaik ,
 Meghana Bellamkonda
